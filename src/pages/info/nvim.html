@@ -1,0 +1,182 @@
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+
+  body {
+    height: 100vh;
+    background-color: #181825;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #cdd6f4;
+  }
+
+  .card {
+    width: 760px;
+    background-color: #1a1b2e;
+    border: 1px solid #313244;
+    border-radius: 12px;
+    padding: 24px 28px;
+  }
+
+  .card-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #89b4fa;
+  }
+
+  .card-subtitle {
+    font-size: 14px;
+    color: #a6adc8;
+    margin-bottom: 20px;
+  }
+
+  /* ===== KEY ITEM ===== */
+  .key-item {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 16px;
+    padding: 12px;
+    background-color: #1e1e2f;
+    border: 1px solid #313244;
+    border-radius: 8px;
+    margin-bottom: 14px;
+  }
+
+  .key-label {
+    font-family: monospace;
+    font-size: 13px;
+    padding: 6px 10px;
+    background-color: #2a2b3d;
+    border-radius: 6px;
+    color: #cba6f7;
+    text-align: center;
+    align-self: center;
+  }
+
+  .key-desc h4 {
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+
+  .key-desc p {
+    font-size: 13px;
+    color: #6c7086;
+  }
+
+  /* ===== COMMAND SECTION ===== */
+  .command-section {
+    margin-top: 20px;
+  }
+
+  .command-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #f9e2af;
+    margin-bottom: 10px;
+  }
+
+  /* ===== SUB COMMAND HORIZONTAL ===== */
+  .sub-commands {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .sub-command {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background-color: #181825;
+    border: 1px solid #313244;
+    border-radius: 8px;
+    font-size: 12px;
+  }
+
+  .sub-key {
+    font-family: monospace;
+    background-color: #2a2b3d;
+    color: #a6e3a1;
+    padding: 4px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+
+  .sub-command p {
+    color: #a6adc8;
+    white-space: nowrap;
+  }
+
+  .card-footer {
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #313244;
+    font-size: 12px;
+    color: #6c7086;
+    text-align: right;
+  }
+</style>
+
+<div class="card">
+  <!-- Header -->
+  <div class="card-header">
+    <div class="card-title">Key Binding Information</div>
+    <div class="card-subtitle">Daftar shortcut dan command editor</div>
+  </div>
+
+  <!-- Key Binding -->
+  <div class="key-item">
+    <div class="key-label">Space + e</div>
+    <div class="key-desc">
+      <h4>Open Navigation Bar</h4>
+      <p>Membuka navigasi bar untuk menampilkan file proyek.</p>
+    </div>
+  </div>
+
+  <div class="key-item">
+    <div class="key-label">Space + h</div>
+    <div class="key-desc">
+      <h4>Open Terminal</h4>
+      <p>Membuka terminal di bagian bawah editor.</p>
+    </div>
+  </div>
+
+  <!-- Command Section -->
+  <div class="command-section">
+    <div class="command-title">Command Terminal</div>
+
+    <div class="key-item">
+      <div class="key-label">cd &lt;nama_project&gt;</div>
+      <div class="key-desc">
+        <h4>Change Directory</h4>
+        <p>Berpindah ke direktori project tertentu.</p>
+      </div>
+    </div>
+
+    <!-- Sub Commands Horizontal -->
+    <div class="sub-commands">
+      <div class="sub-command">
+        <div class="sub-key">cd rs</div>
+        <p>Pindah ke project Rust</p>
+      </div>
+
+      <div class="sub-command">
+        <div class="sub-key">cd js</div>
+        <p>Pindah ke project JavaScript</p>
+      </div>
+
+      <div class="sub-command">
+        <div class="sub-key">cd go</div>
+        <p>Pindah ke project Golang</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="card-footer">Editor Help • Key Binding Reference</div>
+</div>

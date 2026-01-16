@@ -1,0 +1,47 @@
+---
+// di sini informasi Terkait text editor: 
+// 1. key binding yang bisa di gunakan 
+// 2. jenis jenis file 
+
+//gunkan file html
+import vscode from './vscode.html';
+import nvim from './nvim.html';
+
+export function getStaticPaths() {
+  return [
+    { params: { info: "luis" }},
+    { params: { info: "a" }},
+  ];
+}
+
+const { info } = Astro.params;
+---
+
+<vscode/>
+<b></b>
+
+<nvim/>
+<p>
+jenis info yang di dapat : {info }
+</p>
+
+
+
+<style>
+
+  .container {
+    display: flex;
+    justify-content: center ;
+    align-items:  center;
+    gap: 2px;
+  }
+  .container .info-keys { 
+    border: 1x solid;
+    border-radius:  5px;
+  }
+ .container .info-text-editor { 
+    border: 1x solid;
+    border-radius:  5px;
+  }
+</style>
+
