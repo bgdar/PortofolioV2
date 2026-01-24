@@ -1,0 +1,6 @@
+/* tombol menu pada file cardmenu.tsx  */
+.btnMenu:hover {
+  background-color: #094771;
+  scale: 1.1;
+  transition: 0.2s;
+}

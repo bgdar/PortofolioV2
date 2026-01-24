@@ -21,15 +21,14 @@ handleProjectSelected : () =>  Record<ProjectType ,FileHandler>,
 
 <!-- gunkana nerd font -->
 
-<div class="container">
+<nav >
   <!-- // test penggunaan msialnya js -->
   <Filetree tree={fileStucture} handleFileclick={handleFileClick} />
-</div>
+</nav>
 
 <style>
-.container {
+nav {
 width : 100%;
-overflow-x: auto;
 
 }
 </style>

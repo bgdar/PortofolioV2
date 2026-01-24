@@ -1,8 +1,8 @@
 import type { FileHandler, FileTree } from "./type/fileType";
 
-
 // nantik ini isinya file file yang untuk , di masukan ke Text Editor
 export class Javascript implements FileHandler {
+  projectName: string = "Web Route";
   /**
    * Kembalikan Structure folder dan ile untuk nav
    */
@@ -14,14 +14,17 @@ export class Javascript implements FileHandler {
         "route.js": this.routeJS(),
         router: {
           "home.js": "const home = ''",
-          "home2.js": "const home = ''",
+          "home2.js": "const home2 = ''",
           home: {
-            "header.js": "asasa",
+            "header.js": "const header",
           },
         },
         model: { "model.js": "ini model fle" },
       },
     };
+  }
+  getProjectName(): string {
+    return this.projectName;
   }
 
   isFile(file: string): boolean {
@@ -67,9 +70,8 @@ this.getFile("src/model/model.js"); -> "ini model fle"
 
   mainJs(): string {
     return `
-const helllo = (say)=>{
-
-console.info("hello"+say)
+const helllo = (say)=>{\n
+console.info("hello"+say)\n
 }
 
 
@@ -85,6 +87,7 @@ let app = express();
 }
 
 export class Rust implements FileHandler {
+  projectName: string = "Databse Engine";
   getStructure(): FileTree {
     return {
       ".git": "",
@@ -144,6 +147,9 @@ edition = "2021"
         "# Rust Database Engine\n\nSimple Rust project for a database engine prototype.",
     };
   }
+  getProjectName(): string {
+    return this.projectName;
+  }
 
   isFile(file: string): boolean {
     return file.match(/\./) ? true : false; // cari tanda "."
@@ -183,6 +189,7 @@ this.getFile("src/model/model.js"); -> "ini model fle"
 }
 
 export class Golang implements FileHandler {
+  projectName: string = "Portfolio API";
   getStructure(): FileTree {
     return {
       ".git": "",
@@ -282,5 +289,8 @@ this.getFile("src/model/model.js"); -> "ini model fle"
     }
 
     return "";
+  }
+  getProjectName(): string {
+    return this.projectName;
   }
 }

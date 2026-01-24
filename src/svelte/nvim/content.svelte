@@ -4,6 +4,12 @@
   import Header from "./header.svelte";
   import { type ProjectType } from "./components/types";
   import type { FileHandler } from "../../components/type/fileType";
+  import { onMount } from "svelte";
+
+  // antik untuk text editor yang lebih baik , buat maun dan deisan dengan prismjs
+  // import Prism from "prismjs";
+  // import "prismjs/components/prism-javascript";
+  // import "prismjs/themes/prism-tomorrow.css";
 
   type propsType = {
     isTermOpen: boolean;
@@ -82,6 +88,7 @@
 
   let textarea: HTMLTextAreaElement;
 
+  // highlight pertama kali
   $effect(() => {
     if (!projectActive || !fileClickName || !textarea) return;
     handleChoiseFile(fileClickName);

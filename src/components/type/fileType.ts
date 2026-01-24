@@ -3,7 +3,8 @@
  */
 export interface FileHandler {
   getFileByName(fileName: string): string;
-  getStructure() : FileTree
+  getStructure(): FileTree;
+  getProjectName() : string;
 }
 
 type NameFile = string;

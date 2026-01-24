@@ -1,5 +1,5 @@
 /*
- * Semacam Emu untuk menyeleksi jenis project yang akan di gunakan
+ * Semacam Enum untuk menyeleksi jenis project yang akan di gunakan
  */
 export const ProjectType = {
   JS: "js",

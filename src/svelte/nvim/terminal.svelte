@@ -12,7 +12,7 @@
 
   let inputFc: HTMLInputElement;
 
-  const handleKeyDown = (e: KeyboardEvent) => {
+  const handleCommandDown = (e: KeyboardEvent) => {
     if (e.key === "Enter") {
       e.preventDefault();
       if (!cmd.trim()) return;
@@ -72,7 +72,7 @@
         class="terminal-input"
         bind:value={cmd}
         bind:this={inputFc}
-        onkeydown={handleKeyDown}
+        onkeydown={handleCommandDown}
         spellcheck="false"
         autocomplete="off"
       />
